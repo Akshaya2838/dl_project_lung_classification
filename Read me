@@ -1,0 +1,60 @@
+# Lung Disease Classification using Hybrid Deep Learning Models
+
+## 📌 Project Overview
+This project focuses on classifying lung diseases from medical images using **hybrid deep learning architectures**.  
+Multiple state-of-the-art CNN and transformer-based models are combined to improve feature extraction and classification performance.
+
+The project is implemented using **Jupyter Notebooks** and is intended for experimentation and research purposes.
+
+
+## 🧠 Models & Architectures Used
+The following hybrid models are implemented and evaluated:
+
+- **EfficientNetV2 + ResNet50V2**
+- **EfficientNetV2 + Swin Transformer**
+- **ConvNeXt Base + EfficientNetV2**
+- **Custom Deep Learning Hybrid Model**
+
+Each notebook explores a different hybrid architecture and training strategy.
+
+## 🗂️ Project Structure
+dl_project_lung_classification/
+│
+├── convnextbase_effnetv2m_hybrid.ipynb
+├── efficientnetv2_resnet50v2_hybrid.ipynb
+├── efficientnetv2_swin_hybrid_loss.ipynb
+├── dl_hybrid.ipynb
+└── README.md
+
+
+## 📊 Dataset
+- Medical lung image dataset (e.g., X-ray or CT images)
+- Dataset is **not included** in this repository due to size constraints
+- Dataset must be placed manually in the appropriate directory before training
+
+
+## ⚙️ Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+
+## 🚀 How to Run the Project
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Akshaya2838/dl_project_lung_classification.git
+
+📈 Results
+
+Model performance is evaluated using accuracy and loss metrics
+Hybrid architectures demonstrate improved feature learning compared to single models
+Results may vary depending on dataset and hyperparameters
+
+🔮 Future Improvements
+
+Add dataset preprocessing scripts
+Save trained model weights
+Add evaluation metrics (confusion matrix, ROC curves)
+Convert notebooks into modular Python scripts
